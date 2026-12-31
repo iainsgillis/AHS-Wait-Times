@@ -124235,3 +124235,177 @@ report_time,facility_name,wait_time,times_unavailable
 2026-12-30 18:00:00.000000,Sturgeon Community Hospital,414,0
 2026-12-30 18:00:00.000000,University of Alberta Hospital,463,0
 2026-12-30 18:00:00.000000,WestView Health Centre,375,0
+2026-12-30 18:10:00.000000,Airdrie Community Health Centre,256,0
+2026-12-30 18:10:00.000000,Alberta Children's Hospital,163,0
+2026-12-30 18:10:00.000000,Chinook Regional Hospital,200,0
+2026-12-30 18:10:00.000000,Cochrane Community Health Centre,160,0
+2026-12-30 18:10:00.000000,Devon General Hospital,402,0
+2026-12-30 18:10:00.000000,Foothills Medical Centre,417,0
+2026-12-30 18:10:00.000000,Fort Sask Community Hospital,371,0
+2026-12-30 18:10:00.000000,Grande Prairie Regional Hospital,213,0
+2026-12-30 18:10:00.000000,Grey Nuns Community Hospital,521,0
+2026-12-30 18:10:00.000000,Innisfail Health Centre,,1
+2026-12-30 18:10:00.000000,Lacombe Hospital and Care Centre,,1
+2026-12-30 18:10:00.000000,Leduc Community Hospital,432,0
+2026-12-30 18:10:00.000000,Medicine Hat Regional Hospital,126,0
+2026-12-30 18:10:00.000000,Misericordia Community Hospital,444,0
+2026-12-30 18:10:00.000000,Northeast Community Health Centre,375,0
+2026-12-30 18:10:00.000000,Northern Lights Regional Health Centre,53,0
+2026-12-30 18:10:00.000000,Okotoks Health and Wellness Centre,46,0
+2026-12-30 18:10:00.000000,Peter Lougheed Centre,291,0
+2026-12-30 18:10:00.000000,Red Deer Regional Hospital,563,0
+2026-12-30 18:10:00.000000,Rockyview General Hospital,305,0
+2026-12-30 18:10:00.000000,Royal Alexandra Hospital,336,0
+2026-12-30 18:10:00.000000,Sheldon M. Chumir Centre,153,0
+2026-12-30 18:10:00.000000,South Calgary Health Centre,,0
+2026-12-30 18:10:00.000000,South Health Campus Children[;]South Health Campus,196,
+2026-12-30 18:10:00.000000,Stollery Children's Hospital,345,0
+2026-12-30 18:10:00.000000,Strathcona Community Hospital,677,0
+2026-12-30 18:10:00.000000,Sturgeon Community Hospital,428,0
+2026-12-30 18:10:00.000000,University of Alberta Hospital,478,0
+2026-12-30 18:10:00.000000,WestView Health Centre,392,0
+2026-12-30 18:20:00.000000,Airdrie Community Health Centre,218,0
+2026-12-30 18:20:00.000000,Alberta Children's Hospital,160,0
+2026-12-30 18:20:00.000000,Chinook Regional Hospital,200,0
+2026-12-30 18:20:00.000000,Cochrane Community Health Centre,172,0
+2026-12-30 18:20:00.000000,Devon General Hospital,402,0
+2026-12-30 18:20:00.000000,Foothills Medical Centre,405,0
+2026-12-30 18:20:00.000000,Fort Sask Community Hospital,399,0
+2026-12-30 18:20:00.000000,Grande Prairie Regional Hospital,204,0
+2026-12-30 18:20:00.000000,Grey Nuns Community Hospital,532,0
+2026-12-30 18:20:00.000000,Innisfail Health Centre,,1
+2026-12-30 18:20:00.000000,Lacombe Hospital and Care Centre,,1
+2026-12-30 18:20:00.000000,Leduc Community Hospital,394,0
+2026-12-30 18:20:00.000000,Medicine Hat Regional Hospital,126,0
+2026-12-30 18:20:00.000000,Misericordia Community Hospital,419,0
+2026-12-30 18:20:00.000000,Northeast Community Health Centre,404,0
+2026-12-30 18:20:00.000000,Northern Lights Regional Health Centre,53,0
+2026-12-30 18:20:00.000000,Okotoks Health and Wellness Centre,57,0
+2026-12-30 18:20:00.000000,Peter Lougheed Centre,300,0
+2026-12-30 18:20:00.000000,Red Deer Regional Hospital,557,0
+2026-12-30 18:20:00.000000,Rockyview General Hospital,314,0
+2026-12-30 18:20:00.000000,Royal Alexandra Hospital,331,0
+2026-12-30 18:20:00.000000,Sheldon M. Chumir Centre,135,0
+2026-12-30 18:20:00.000000,South Calgary Health Centre,,0
+2026-12-30 18:20:00.000000,South Health Campus Children[;]South Health Campus,172,
+2026-12-30 18:20:00.000000,Stollery Children's Hospital,318,0
+2026-12-30 18:20:00.000000,Strathcona Community Hospital,668,0
+2026-12-30 18:20:00.000000,Sturgeon Community Hospital,441,0
+2026-12-30 18:20:00.000000,University of Alberta Hospital,475,0
+2026-12-30 18:20:00.000000,WestView Health Centre,410,0
+2026-12-30 18:30:00.000000,Airdrie Community Health Centre,230,0
+2026-12-30 18:30:00.000000,Alberta Children's Hospital,162,0
+2026-12-30 18:30:00.000000,Chinook Regional Hospital,207,0
+2026-12-30 18:30:00.000000,Cochrane Community Health Centre,191,0
+2026-12-30 18:30:00.000000,Devon General Hospital,439,0
+2026-12-30 18:30:00.000000,Foothills Medical Centre,407,0
+2026-12-30 18:30:00.000000,Fort Sask Community Hospital,428,0
+2026-12-30 18:30:00.000000,Grande Prairie Regional Hospital,208,0
+2026-12-30 18:30:00.000000,Grey Nuns Community Hospital,543,0
+2026-12-30 18:30:00.000000,Innisfail Health Centre,,1
+2026-12-30 18:30:00.000000,Lacombe Hospital and Care Centre,,1
+2026-12-30 18:30:00.000000,Leduc Community Hospital,413,0
+2026-12-30 18:30:00.000000,Medicine Hat Regional Hospital,136,0
+2026-12-30 18:30:00.000000,Misericordia Community Hospital,460,0
+2026-12-30 18:30:00.000000,Northeast Community Health Centre,408,0
+2026-12-30 18:30:00.000000,Northern Lights Regional Health Centre,61,0
+2026-12-30 18:30:00.000000,Okotoks Health and Wellness Centre,57,0
+2026-12-30 18:30:00.000000,Peter Lougheed Centre,309,0
+2026-12-30 18:30:00.000000,Red Deer Regional Hospital,517,0
+2026-12-30 18:30:00.000000,Rockyview General Hospital,302,0
+2026-12-30 18:30:00.000000,Royal Alexandra Hospital,309,0
+2026-12-30 18:30:00.000000,Sheldon M. Chumir Centre,155,0
+2026-12-30 18:30:00.000000,South Calgary Health Centre,,0
+2026-12-30 18:30:00.000000,South Health Campus Children[;]South Health Campus,147,
+2026-12-30 18:30:00.000000,Stollery Children's Hospital,334,0
+2026-12-30 18:30:00.000000,Strathcona Community Hospital,660,0
+2026-12-30 18:30:00.000000,Sturgeon Community Hospital,423,0
+2026-12-30 18:30:00.000000,University of Alberta Hospital,471,0
+2026-12-30 18:30:00.000000,WestView Health Centre,428,0
+2026-12-30 18:40:00.000000,Airdrie Community Health Centre,230,0
+2026-12-30 18:40:00.000000,Alberta Children's Hospital,170,0
+2026-12-30 18:40:00.000000,Chinook Regional Hospital,207,0
+2026-12-30 18:40:00.000000,Cochrane Community Health Centre,220,0
+2026-12-30 18:40:00.000000,Devon General Hospital,475,0
+2026-12-30 18:40:00.000000,Foothills Medical Centre,395,0
+2026-12-30 18:40:00.000000,Fort Sask Community Hospital,456,0
+2026-12-30 18:40:00.000000,Grande Prairie Regional Hospital,242,0
+2026-12-30 18:40:00.000000,Grey Nuns Community Hospital,543,0
+2026-12-30 18:40:00.000000,Innisfail Health Centre,,1
+2026-12-30 18:40:00.000000,Lacombe Hospital and Care Centre,,1
+2026-12-30 18:40:00.000000,Leduc Community Hospital,451,0
+2026-12-30 18:40:00.000000,Medicine Hat Regional Hospital,124,0
+2026-12-30 18:40:00.000000,Misericordia Community Hospital,485,0
+2026-12-30 18:40:00.000000,Northeast Community Health Centre,396,0
+2026-12-30 18:40:00.000000,Northern Lights Regional Health Centre,61,0
+2026-12-30 18:40:00.000000,Okotoks Health and Wellness Centre,46,0
+2026-12-30 18:40:00.000000,Peter Lougheed Centre,316,0
+2026-12-30 18:40:00.000000,Red Deer Regional Hospital,509,0
+2026-12-30 18:40:00.000000,Rockyview General Hospital,285,0
+2026-12-30 18:40:00.000000,Royal Alexandra Hospital,336,0
+2026-12-30 18:40:00.000000,Sheldon M. Chumir Centre,159,0
+2026-12-30 18:40:00.000000,South Calgary Health Centre,,0
+2026-12-30 18:40:00.000000,South Health Campus Children[;]South Health Campus,147,
+2026-12-30 18:40:00.000000,Stollery Children's Hospital,351,0
+2026-12-30 18:40:00.000000,Strathcona Community Hospital,619,0
+2026-12-30 18:40:00.000000,Sturgeon Community Hospital,432,0
+2026-12-30 18:40:00.000000,University of Alberta Hospital,478,0
+2026-12-30 18:40:00.000000,WestView Health Centre,410,0
+2026-12-30 18:50:00.000000,Airdrie Community Health Centre,218,0
+2026-12-30 18:50:00.000000,Alberta Children's Hospital,167,0
+2026-12-30 18:50:00.000000,Chinook Regional Hospital,194,0
+2026-12-30 18:50:00.000000,Cochrane Community Health Centre,236,0
+2026-12-30 18:50:00.000000,Devon General Hospital,475,0
+2026-12-30 18:50:00.000000,Foothills Medical Centre,405,0
+2026-12-30 18:50:00.000000,Fort Sask Community Hospital,456,0
+2026-12-30 18:50:00.000000,Grande Prairie Regional Hospital,189,0
+2026-12-30 18:50:00.000000,Grey Nuns Community Hospital,499,0
+2026-12-30 18:50:00.000000,Innisfail Health Centre,,1
+2026-12-30 18:50:00.000000,Lacombe Hospital and Care Centre,,1
+2026-12-30 18:50:00.000000,Leduc Community Hospital,432,0
+2026-12-30 18:50:00.000000,Medicine Hat Regional Hospital,122,0
+2026-12-30 18:50:00.000000,Misericordia Community Hospital,459,0
+2026-12-30 18:50:00.000000,Northeast Community Health Centre,396,0
+2026-12-30 18:50:00.000000,Northern Lights Regional Health Centre,70,0
+2026-12-30 18:50:00.000000,Okotoks Health and Wellness Centre,57,0
+2026-12-30 18:50:00.000000,Peter Lougheed Centre,312,0
+2026-12-30 18:50:00.000000,Red Deer Regional Hospital,526,0
+2026-12-30 18:50:00.000000,Rockyview General Hospital,307,0
+2026-12-30 18:50:00.000000,Royal Alexandra Hospital,322,0
+2026-12-30 18:50:00.000000,Sheldon M. Chumir Centre,164,0
+2026-12-30 18:50:00.000000,South Calgary Health Centre,,0
+2026-12-30 18:50:00.000000,South Health Campus Children[;]South Health Campus,196,
+2026-12-30 18:50:00.000000,Stollery Children's Hospital,356,0
+2026-12-30 18:50:00.000000,Strathcona Community Hospital,596,0
+2026-12-30 18:50:00.000000,Sturgeon Community Hospital,450,0
+2026-12-30 18:50:00.000000,University of Alberta Hospital,484,0
+2026-12-30 18:50:00.000000,WestView Health Centre,410,0
+2026-12-30 19:00:00.000000,Airdrie Community Health Centre,230,0
+2026-12-30 19:00:00.000000,Alberta Children's Hospital,181,0
+2026-12-30 19:00:00.000000,Chinook Regional Hospital,194,0
+2026-12-30 19:00:00.000000,Cochrane Community Health Centre,162,0
+2026-12-30 19:00:00.000000,Devon General Hospital,548,0
+2026-12-30 19:00:00.000000,Foothills Medical Centre,392,0
+2026-12-30 19:00:00.000000,Fort Sask Community Hospital,456,0
+2026-12-30 19:00:00.000000,Grande Prairie Regional Hospital,195,0
+2026-12-30 19:00:00.000000,Grey Nuns Community Hospital,477,0
+2026-12-30 19:00:00.000000,Innisfail Health Centre,,1
+2026-12-30 19:00:00.000000,Lacombe Hospital and Care Centre,,1
+2026-12-30 19:00:00.000000,Leduc Community Hospital,432,0
+2026-12-30 19:00:00.000000,Medicine Hat Regional Hospital,119,0
+2026-12-30 19:00:00.000000,Misericordia Community Hospital,474,0
+2026-12-30 19:00:00.000000,Northeast Community Health Centre,420,0
+2026-12-30 19:00:00.000000,Northern Lights Regional Health Centre,79,0
+2026-12-30 19:00:00.000000,Okotoks Health and Wellness Centre,133,0
+2026-12-30 19:00:00.000000,Peter Lougheed Centre,343,0
+2026-12-30 19:00:00.000000,Red Deer Regional Hospital,574,0
+2026-12-30 19:00:00.000000,Rockyview General Hospital,309,0
+2026-12-30 19:00:00.000000,Royal Alexandra Hospital,325,0
+2026-12-30 19:00:00.000000,Sheldon M. Chumir Centre,181,0
+2026-12-30 19:00:00.000000,South Calgary Health Centre,,0
+2026-12-30 19:00:00.000000,South Health Campus Children[;]South Health Campus,172,
+2026-12-30 19:00:00.000000,Stollery Children's Hospital,384,0
+2026-12-30 19:00:00.000000,Strathcona Community Hospital,571,0
+2026-12-30 19:00:00.000000,Sturgeon Community Hospital,450,0
+2026-12-30 19:00:00.000000,University of Alberta Hospital,504,0
+2026-12-30 19:00:00.000000,WestView Health Centre,458,0
